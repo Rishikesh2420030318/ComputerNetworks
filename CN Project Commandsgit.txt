@@ -1,0 +1,10 @@
+CN Project
+
+pip install paho-mqtt
+pip install network
+sudo apt update
+sudo apt install mosquitto mosquitto-clients
+sudo systemctl start mosquito
+ping localhost
+ip link show
+netstat -tulnp
